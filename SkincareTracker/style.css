@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fdf6f0;
+    color:#333;
+    padding:20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+header h1{
+    text-align: center;
+    color:#a8577e;
+    margin-bottom: 30px;
+}
+section{
+    background: white;
+    padding:20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+h2{
+    color: #a8577e;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f0d9e5;
+    padding-bottom: 8px;
+}
+.form_group{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+.form_group input,
+.form_group select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    flex: 1;
+    min-width: 140px;
+}
+.form_group button {
+    padding: 10px 20px;
+    background-color: #a8577e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+.form_group button:hover {
+    background-color: #8c4468;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+th{
+    background-color: #f9eef3;
+    color: #a8577e;
+}
+th:hover{
+    background-color: #fdf6f0;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skincare Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Skincare Routine Tracker</h1>
+    </header>
+    <main>
+        <section id="today_routine">
+            <h2>Today's Routine</h2>
+            <ul id="routine_list">
+                <!-- Routine items will be dynamically added here -->
+            </ul>
+        </section>
+        <section id="add_product">
+            <h2>Add new Product</h2>
+            <div class="from_group">
+                <input type="text" id="product_name" placeholder="Product name">
+                <select id="product_category">
+                    <option value="Cleanser">Cleanser</option>
+                    <option value="Serum">Serum</option>
+                    <option value="Moisturizer">Moisturizer</option>
+                    <option value="Toner">Toner</option>
+                    <option value="Sunscreen">Sunscreen</option>
+                </select>
+                <input type="number" id="product_frequency" placeholder="Every how many days?">
+                <input type="date" id="product_expiry">
+                <button id="add_btn">Add Product</button>
+            </div>
+        </section>
+        <section>
+            <h2>My Products</h2>
+            <table id="products_table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Category</th>
+                        <th>Frequency (days)</th>
+                        <th>Expiry Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!--js will fill this dynamically-->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
